@@ -10,9 +10,7 @@ describe('Footer', () => {
     expect(screen.getByText('UK Tech-for-Good')).toBeInTheDocument();
     expect(screen.getByText('Browse')).toBeInTheDocument();
     expect(screen.getByText('Info')).toBeInTheDocument();
-  
-
-});
+  });
 
   it('has links to key pages', () => {
     render(<Footer />);
